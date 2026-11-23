@@ -10,7 +10,7 @@ Welcome to my CCNA lab portfolio! This repository contains my completed Packet T
 
 \- \[x] Day 01 - Packet Tracer Introduction
 
-\- \[ ] Day 02 - Network Devices
+\- \[x] Day 02 - Network Devices
 
 \- \[ ] Day 03 - OSI Model
 
